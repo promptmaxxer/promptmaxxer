@@ -4,6 +4,8 @@ I build hardware, robotics, and small local AI tools.
 
 ## Active projects
 
+[hookdoc](https://github.com/promptmaxxer/hookdoc) is a zero-dependency CLI that audits hooks, skills, and compatibility configs across Grok Build, Antigravity, Claude Code, and Codex with why-not tracing and `.bak`-backed fixes.
+
 [HX6](https://github.com/promptmaxxer/HX6) is an open-source 6-DOF hexapod currently in CAD and simulation. It includes Rust and Python inverse kinematics, Lean 4 math checks, printable test-leg STLs, and browser visualisers. Help with electronics, firmware, or gait tuning is welcome.
 
 [ARCH](https://github.com/promptmaxxer/ARCH) is a 30-game ESP32 arcade console running on a 128x64 SSD1306 OLED with one thumbstick and Python-generated 3D-printable STL mounts.

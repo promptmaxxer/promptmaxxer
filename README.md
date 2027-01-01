@@ -4,7 +4,9 @@ I build hardware, robotics, and small local AI tools.
 
 ## Active projects
 
-[hookdoc](https://github.com/promptmaxxer/hookdoc) is a zero-dependency CLI that audits hooks, skills, and compatibility configs across Grok Build, Antigravity, Claude Code, and Codex with why-not tracing and `.bak`-backed fixes.
+[whynot](https://github.com/promptmaxxer/whynot) is a zero-dependency why-not provenance debugger for `.gitignore`, `CODEOWNERS`, and GitHub Actions path filters.
+
+[hookdoc](https://github.com/promptmaxxer/hookdoc) is a zero-dependency CLI that audits hooks, skills, and compatibility configs across Grok Build, Antigravity, Claude Code, and Codex with live matcher simulation, why-not tracing, and `.bak`-backed fixes.
 
 [HX6](https://github.com/promptmaxxer/HX6) is an open-source 6-DOF hexapod currently in CAD and simulation. It includes Rust and Python inverse kinematics, Lean 4 math checks, printable test-leg STLs, and browser visualisers. Help with electronics, firmware, or gait tuning is welcome.
 
